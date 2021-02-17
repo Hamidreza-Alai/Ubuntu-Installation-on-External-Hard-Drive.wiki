@@ -6,4 +6,8 @@ As many of us use the Microsoft Windows or mac as our primary operating systems,
 2) Using a Virtual Machine (VM) to virtually use the Ubuntu system.
 3) Installing the Ubuntu system on an external hard drive to avoid hard drive partitioning.
 
-Our main goal here is to investigate the possibility of using the third solution.
+Our main goal here is to investigate the possibility of using the third solution. The questions are:
+
+1) Is it possible to go for this solution?
+2) What are the risks?
+3) Is it going to be slow (using ROS and Gazebo)?
