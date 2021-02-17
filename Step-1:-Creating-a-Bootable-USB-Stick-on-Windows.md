@@ -1,4 +1,4 @@
-# Step 1: Creating a Bootable USB Stick on Windows
+# Creating a Bootable USB Stick on Windows
 
 One can follow the instructions provided in the page below to create an Ubuntu USB flash, which is the first step to install Ubuntu:
 
