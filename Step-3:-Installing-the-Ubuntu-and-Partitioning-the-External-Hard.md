@@ -3,13 +3,13 @@
 * One can follow the steps provided in the link below to install Ubuntu on the external hard while doing some additional steps:
 https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview`
 
-* As we are not installing Ubuntu on an internal hard disk, the partitioning of the hard have to be done manually. This is related to the step ["Allocate Drive"](https://ubuntu.com/tutorials/install-ubuntu-desktop#6-allocate-drive-space) on the "Installation Type" tab. Choose the "Something Else" option to do the partitioning manually.
+* As we are not installing Ubuntu on an internal hard disk, the partitioning of the hard should be done manually. This is related to the step ["Allocate Drive"](https://ubuntu.com/tutorials/install-ubuntu-desktop#6-allocate-drive-space) on the "Installation Type" tab. Choose the "Something Else" option to do the partitioning manually.
 
-* Click this [link](https://help.ubuntu.com/community/DiskSpace) to get information about the required partitions for Ubuntu installation. The required spaces are different for non-GPT (e.g. MBR) and GPT type disks. One can format the external SSD hard with the type of MBR to avoid creating an extra partition on the disk. 
+* Click this [link](https://help.ubuntu.com/community/DiskSpace) to get information about the required partitions for Ubuntu installation. The required spaces are different for non-GPT (e.g. MBR) and GPT type disks. One can format the external SSD hard with the type of MBR to avoid creating an extra partition on the disk. In what follows, the installation steps for a non-GPT hard are provided.
 
 * To check if the hard is GPT or not in Windows 10, search and open the "computer management" app in your system. You can see all of the disks connected to your system and the detailed partitions in the lower tab. Right-click on the disk you want to check and choose properties. Check the volume tab for the partition style. You can format a disk to change the partition style into MBR, _**but be sure that you are formatting the correct disk and also prepare a back-up of your information to avoid losing data**_.
 
-* The following steps are followed after choosing the "Something Else" option (for our purpose, it is non-GPT hard):
+* The following steps are followed after choosing the "Something Else" option (for a non-GPT hard):
 
    0. _**Important Note:**_ If you already have multiple operating systems (e.g. another Ubuntu), you should do additional steps to the following ones to avoid conflicts of the partitions during the Ubuntu installation. These steps are not included here.
 
