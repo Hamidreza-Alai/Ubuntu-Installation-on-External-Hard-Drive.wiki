@@ -12,4 +12,4 @@ Our main goal here is to investigate the possibility of using the third solution
 2) What are the risks?
 3) Is it going to be slow (using ROS and Gazebo)?
 
-[Next Page](https://github.com/Hamidreza-Alai/Ubuntu-Installation-on-External-Hard-Drive/wiki/1.-External-Hard-Specifications)
+> [Next Page](https://github.com/Hamidreza-Alai/Ubuntu-Installation-on-External-Hard-Drive/wiki/1.-External-Hard-Specifications)
