@@ -12,4 +12,5 @@ In terms of reliability, the SSD is preferred.
 Depending on the amount of works and projects an individual do in Ubuntu, one can go with different sizes. A 240 GB hard is chosen for our purpose.
 
 [Previous Page](https://github.com/Hamidreza-Alai/Ubuntu-Installation-on-External-Hard-Drive/wiki) 
+
 [Next Page](https://github.com/Hamidreza-Alai/Ubuntu-Installation-on-External-Hard-Drive/wiki/Step-2:-Creating-a-Bootable-USB-Stick-on-Windows)
