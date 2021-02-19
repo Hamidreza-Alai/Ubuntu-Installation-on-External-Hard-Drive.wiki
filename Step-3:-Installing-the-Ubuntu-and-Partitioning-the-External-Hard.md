@@ -19,3 +19,5 @@ https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview`
    4. _**Continue the Installation:**_ Select the correct space to install Ubuntu and continue the steps provided in the aforementioned link above.
 
 [Previous Page](https://github.com/Hamidreza-Alai/Ubuntu-Installation-on-External-Hard-Drive/wiki/Step-2:-Creating-a-Bootable-USB-Stick-on-Windows) 
+
+[Next Page](https://github.com/Hamidreza-Alai/Ubuntu-Installation-on-External-Hard-Drive/wiki/Step-3:-Installing-the-Ubuntu-and-Partitioning-the-External-Hard)
