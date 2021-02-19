@@ -14,3 +14,5 @@ Second one is a general risk of Ubuntu installation on systems including RST (Ra
 3) Is it going to be slow (using ROS and Gazebo)?
 
 Answer: The system itself has a very good speed and nothing out of ordinary was detected. Further investigation is required to answer this question.
+
+[Previous Page](https://github.com/Hamidreza-Alai/Ubuntu-Installation-on-External-Hard-Drive/wiki/Step-2:-Creating-a-Bootable-USB-Stick-on-Windows) 
