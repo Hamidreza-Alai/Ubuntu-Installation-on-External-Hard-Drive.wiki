@@ -18,4 +18,4 @@ https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview`
    3. _**Create the Primary Root Partition:**_ In this tutorial, the home partition was not separated from the root space. To create the primary space, use the full remaining empty size of your hard. Choose the type of partition to be "Primary", and the location as the "End of this space". In the "use as:" part select "Ext4journaling file system" and change the mount point to "\\". Click OK to proceed.
    4. _**Continue the Installation:**_ Select the correct space to install Ubuntu and continue the steps provided in the aforementioned link above.
 
-[Previous Page](https://github.com/Hamidreza-Alai/Ubuntu-Installation-on-External-Hard-Drive/wiki/Step-1:-External-Hard-Specifications) 
+[Previous Page](https://github.com/Hamidreza-Alai/Ubuntu-Installation-on-External-Hard-Drive/wiki/Step-2:-Creating-a-Bootable-USB-Stick-on-Windows) 
