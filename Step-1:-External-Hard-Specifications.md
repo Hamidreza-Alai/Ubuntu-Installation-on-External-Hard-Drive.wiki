@@ -6,7 +6,7 @@ First we should choose an appropriate external hard for this purpose:
 As the data-transfer for the USB 3.1 (or 3.0) is faster than USB 2.0, it is definitely something to be considered for our purpose.
 
 ## SSD vs HDD
-In terms of reliability, the SSD is preferred.
+In terms of reliability, the SSD option is preferred.
 
 ## Size
 Depending on the amount of works and projects an individual do in Ubuntu, one can go with different sizes. A 240 GB hard is chosen for our purpose.
