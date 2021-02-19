@@ -4,7 +4,7 @@ Answers to the questions of this article:
 
 1) Is it possible to go for this solution?
 
-Answer: Yes, the solution of installing the Ubuntu on an external hard is absolutely possible.
+   Answer: Yes, the solution of installing the Ubuntu on an external hard is absolutely possible.
 
 2) What are the risks?
 
