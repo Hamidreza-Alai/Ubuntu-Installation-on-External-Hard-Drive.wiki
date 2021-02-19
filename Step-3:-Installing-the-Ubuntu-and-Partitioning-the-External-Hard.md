@@ -20,4 +20,4 @@ https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview`
 
 [Previous Page](https://github.com/Hamidreza-Alai/Ubuntu-Installation-on-External-Hard-Drive/wiki/Step-2:-Creating-a-Bootable-USB-Stick-on-Windows) 
 
-[Next Page](https://github.com/Hamidreza-Alai/Ubuntu-Installation-on-External-Hard-Drive/wiki/Step-3:-Installing-the-Ubuntu-and-Partitioning-the-External-Hard)
+[Next Page](https://github.com/Hamidreza-Alai/Ubuntu-Installation-on-External-Hard-Drive/wiki/Step-4:-Conclusion)
