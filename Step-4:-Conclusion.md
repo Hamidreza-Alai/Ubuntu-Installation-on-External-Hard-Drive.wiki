@@ -15,4 +15,4 @@ Second one is a general risk of Ubuntu installation on systems including RST (Ra
 
 Answer: The system itself has a very good speed and nothing out of ordinary was detected. Further investigation is required to answer this question.
 
-[Previous Page](https://github.com/Hamidreza-Alai/Ubuntu-Installation-on-External-Hard-Drive/wiki/Step-2:-Creating-a-Bootable-USB-Stick-on-Windows) 
+[Previous Page](https://github.com/Hamidreza-Alai/Ubuntu-Installation-on-External-Hard-Drive/wiki/Step-3:-Installing-the-Ubuntu-and-Partitioning-the-External-Hard) 
